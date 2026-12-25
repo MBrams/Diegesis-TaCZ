@@ -1,0 +1,8 @@
+{
+  "name": "tacz.block.gun_smith_table.name",
+  "display": "tacz:gun_smith_table_display",
+  "data": "tacz:gun_smith_table",
+  "tooltip": "tacz.block.gun_smith_table.desc",
+  "id": "tacz:gun_smith_table",
+  "sort": 1
+}

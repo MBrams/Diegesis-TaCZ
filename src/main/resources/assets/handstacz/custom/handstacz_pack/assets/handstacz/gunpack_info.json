@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "name": "HandsTaCZ Pack",
+  "desc": "Replaces the gun_smith_table model and texture.",
+  "license": "CC BY-NC-ND 4.0",
+  "authors": [
+    "IJD"
+  ],
+  "date": "2026-12-22"
+}
